@@ -3,6 +3,28 @@
 Todas as mudanças relevantes do projeto ficam registradas aqui.
 Cada versão tem sua própria pasta no repositório (ex.: `alpha_0.2/`).
 
+## [alpha 0.6] — 2026-12-16
+
+Nova tela **Assinaturas**.
+
+### Adicionado
+- **Assinaturas** no menu, com um mini dashboard por mês:
+  - gasto do mês com assinaturas (e comparação com o mês anterior), quanto isso representa **da renda** e **das despesas** do mês,
+    número de assinaturas ativas e custo estimado por mês e por ano;
+  - lista dos serviços com **logo**, data e valor da última cobrança e status (*Cobrada*, *Ainda não cobrada*, *Não cobrada*, *Sem cobrança recente*);
+  - gráfico dos últimos 6 meses e lista das cobranças do mês;
+  - atalhos para registrar a cobrança dos serviços mais comuns.
+- O serviço é **reconhecido pela descrição** da transação na categoria Assinaturas (Netflix, Spotify, Amazon Prime, HBO Max, Disney+,
+  YouTube Premium, Globoplay, Apple Music, Paramount+, ChatGPT e outros). Logos do [Simple Icons](https://simpleicons.org) (CC0);
+  serviços sem logo lá (Amazon Prime, Disney+, Globoplay, ChatGPT, Microsoft 365, Canva, Adobe…) usam um selo com a cor e a sigla da marca.
+- **Formulário de transação**: na categoria Assinaturas aparece um campo discreto com o serviço reconhecido, o total de assinaturas
+  do mês e quanto ele representa da renda com o valor digitado.
+- Transações de assinatura mostram o logo do serviço nas listas.
+- Dados de exemplo com Amazon Prime, HBO Max (assinada há pouco) e Disney+ (cancelada).
+
+### Alterado
+- No celular, a barra de navegação inferior rola na horizontal (são 7 itens) e mantém o item ativo visível.
+
 ## [alpha 0.5] — 2026-12-16
 
 **Meta de investimentos mensais.**
