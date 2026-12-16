@@ -3,6 +3,29 @@
 Todas as mudanças relevantes do projeto ficam registradas aqui.
 Cada versão tem sua própria pasta no repositório (ex.: `alpha_0.2/`).
 
+## [alpha 0.7] — 2026-12-16
+
+Nova tela **Contas** (compras parceladas).
+
+### Adicionado
+- **Contas**: cadastre um item com nome, **categoria livre** (digite qualquer nome; ela fica salva como sugestão), valor total,
+  número de parcelas, mês da primeira parcela e dia do vencimento.
+  - Mini dashboard por mês: total de parcelas do mês, quanto isso representa **da renda** e **dos gastos do mês**,
+    e **quanto ainda dá para assumir por mês** em novas parcelas.
+  - **Recomendação**: o menor valor entre (a) o que falta para chegar a 30% da renda comprometida com parcelas e
+    (b) o que sobra depois dos gastos e investimentos de costume (média dos últimos 3 meses) e das parcelas atuais.
+  - Lista das contas com parcela atual (ex.: 4/10), vencimento, progresso, quanto falta e quando termina.
+  - Botão **Pagar**: registra a parcela como despesa na nova categoria **Parcelas** (clicar em "Paga" desfaz).
+  - Gráfico do compromisso nos próximos 12 meses ("sem parcelas a partir de…") e total por categoria.
+  - No formulário, um aviso mostra o valor da parcela e se ela cabe na recomendação.
+- **Visão geral**: card **"A pagar no mês"**, juntando as parcelas das contas e as assinaturas ativas, com total,
+  quanto falta pagar e botões para pagar/registrar.
+- Dados de exemplo com duas contas (Celular novo 10x e Geladeira 12x).
+
+### Alterado
+- "Contas" saiu do "Em breve" e virou item do menu (o "Em breve" ficou vazio e some).
+- Migração automática dos dados para a versão 5 (contas e categoria Parcelas), sem perder nada da 0.6.
+
 ## [alpha 0.6] — 2026-12-16
 
 Nova tela **Assinaturas**.

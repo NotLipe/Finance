@@ -8,7 +8,8 @@ Ferramenta de controle de gastos — inicialmente para uso pessoal, com planos d
 - [`alpha_0.2/`](alpha_0.2/) — tudo da 0.1 + categorias de despesa "Cartão de crédito" e "Investimentos" (aportes mensais) e criação de categoria direto do formulário de transação.
 - [`alpha_0.4/`](alpha_0.4/) — tudo da 0.2 + **Metas** (orçamento com previsão de fechamento, projeção de 6 meses e objetivos de economia).
 - [`alpha_0.5/`](alpha_0.5/) — tudo da 0.4 + **meta de investimentos mensais** (topo de Metas, aviso no formulário de transação e status no dashboard).
-- [`alpha_0.6/`](alpha_0.6/) — versão atual: tudo da 0.5 + **Assinaturas** (mini dashboard com logos dos serviços, peso na renda e status de cobrança).
+- [`alpha_0.6/`](alpha_0.6/) — tudo da 0.5 + **Assinaturas** (mini dashboard com logos dos serviços, peso na renda e status de cobrança).
+- [`alpha_0.7/`](alpha_0.7/) — versão atual: tudo da 0.6 + **Contas** (compras parceladas, recomendação de quanto ainda cabe no mês e card "A pagar" no dashboard).
 
 O histórico de mudanças está no [CHANGELOG](CHANGELOG.md).
 
@@ -19,6 +20,7 @@ O histórico de mudanças está no [CHANGELOG](CHANGELOG.md).
 - [x] Metas: orçamento, projeção e objetivos
 - [x] Meta de investimentos mensais
 - [ ] Metas: simulador "e se?", sobra acumulada entre meses e alertas de limite
-- [ ] Contas e saldos por banco
+- [x] Contas (compras parceladas)
+- [ ] Saldos por banco
 - [ ] Login e sincronização na nuvem
 - [ ] Versões desktop e mobile
