@@ -3,6 +3,28 @@
 Todas as mudanças relevantes do projeto ficam registradas aqui.
 Cada versão tem sua própria pasta no repositório (ex.: `alpha_0.2/`).
 
+## [alpha 0.5] — 2026-12-16
+
+**Meta de investimentos mensais.**
+
+### Adicionado
+- **Meta de investimentos mensais** no topo da tela Metas (visível em todas as abas): você define quanto quer investir por mês e vê
+  quanto já investiu no mês, a porcentagem da meta, o status (*Em andamento*, *Atingida* ou *Não atingida* em meses passados),
+  quanto falta, o **total já guardado** em aportes, os rendimentos do mês e um histórico dos últimos 6 meses. Tem botão "Registrar aporte".
+- **Resumo no formulário de transação**: ao escolher uma categoria de investimento (despesa), aparece um campo discreto com quanto
+  já foi investido no mês da data, a meta e como fica com o valor digitado (ex.: "faltam R$ 1.200,00" ou "bate a meta").
+- **Visão geral**: o card de saldo mostra o status da meta de investimentos e do orçamento do mês (com atalho para Metas),
+  e a lista de categorias de despesa mostra o limite de cada uma, colorido pelo status.
+- Categorias podem ser marcadas como **"Conta como investimento"** (despesa = aporte, receita = rendimento). As duas categorias
+  "Investimentos" já vêm marcadas, e a tela Categorias mostra um selo "investimento".
+
+### Alterado
+- Categorias de investimento saíram dos **limites de gasto** (lista, sugestão de limites e teto mensal): aporte segue a meta de investimentos.
+- Na **Projeção**, o cenário "se cumprir as metas" usa a meta de investimentos (ou a média de aportes, se não houver meta).
+- "Registrar aporte" dos objetivos funciona com qualquer categoria de despesa marcada como investimento.
+- Dados de exemplo incluem meta de investimentos de R$ 1.500,00.
+- Migração automática dos dados para a versão 4, sem perder nada da 0.4.
+
 ## [alpha 0.4] — 2026-11-12
 
 Nova tela **Metas**. (Não houve versão 0.3.)
