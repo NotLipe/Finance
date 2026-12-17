@@ -1,0 +1,31 @@
+// Configuração do Worker "finance" (Cloudflare).
+// - public/  → o site (arquivos estáticos)
+// - src/     → a API (/api/...), que lê e grava no banco D1
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "finance",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "none"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "finance-db",
+      // Cole aqui o "database_id" que o comando `npx wrangler d1 create finance-db` mostrar.
+      "database_id": "COLE-AQUI-O-ID-DO-BANCO",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    // Preencha depois de configurar o Cloudflare Access (ver README):
+    // endereço da sua equipe no Zero Trust, ex.: "https://minha-equipe.cloudflareaccess.com"
+    "ACCESS_TEAM_DOMAIN": "",
+    // "Application Audience (AUD) Tag" da aplicação no Access
+    "ACCESS_AUD": ""
+  },
+  "observability": { "enabled": true }
+}

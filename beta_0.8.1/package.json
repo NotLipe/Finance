@@ -1,0 +1,15 @@
+{
+  "name": "finance",
+  "version": "0.8.1",
+  "private": true,
+  "description": "Finance (beta 0.8.1): site + API na Cloudflare (Workers + D1)",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler d1 migrations apply finance-db --local && wrangler dev",
+    "db:migrate": "wrangler d1 migrations apply finance-db --remote",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

@@ -1,0 +1,4 @@
+# Copie para .dev.vars (que NÃO vai para o Git) para testar no seu computador com `npm run dev`.
+# Simula um usuário logado, já que o Cloudflare Access só existe no site publicado.
+# Só funciona em localhost.
+DEV_USER_EMAIL=voce@exemplo.com

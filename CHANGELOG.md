@@ -3,6 +3,24 @@
 Todas as mudanças relevantes do projeto ficam registradas aqui.
 Cada versão tem sua própria pasta no repositório (ex.: `alpha_0.2/`).
 
+## [beta 0.8.1] — 2026-12-17
+
+Primeira versão **beta**: o Finance sai do `localhost` e vai para a nuvem (Cloudflare).
+
+### Adicionado
+- **Servidor na Cloudflare** (`beta_0.8.1/`): um Worker serve o site e uma API (`/api/me`, `/api/sync`), com os dados no banco **D1**.
+- **Login com Cloudflare Access**: só e-mails liberados entram. O servidor confere a assinatura do token do Access em toda chamada.
+- **Sincronização** entre computador e celular:
+  - ao abrir, ao voltar para a aba, ao reconectar e a cada 60 s o app busca novidades; mudanças locais são enviadas em ~1 s;
+  - só o que mudou é enviado (cada transação é uma linha no banco);
+  - funciona **sem internet**: continua salvando no navegador e envia quando a conexão volta;
+  - no primeiro acesso, se a nuvem já tem dados eles são baixados; se está vazia, os dados do navegador sobem.
+- Rodapé do menu e card **Conta** em Ajustes mostram o e-mail, a situação (Sincronizado, Sincronizando, Sem internet…), "Sincronizar agora" e "Sair".
+- Tabela de transações pronta para receber lançamentos criados pelo servidor — a base da futura **integração com bancos**.
+
+### Alterado
+- Versão exibida passa a ser "beta 0.8.1"; em Ajustes, "Sobre" lista a integração com bancos como próximo passo.
+
 ## [alpha 0.7] — 2026-12-16
 
 Nova tela **Contas** (compras parceladas).
