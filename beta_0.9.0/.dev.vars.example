@@ -1,0 +1,11 @@
+# Copie para .dev.vars (que NÃO vai para o Git) para testar no seu computador com `npm run dev`.
+# Simula um usuário logado, já que o Cloudflare Access só existe no site publicado.
+# Só funciona em localhost.
+DEV_USER_EMAIL=voce@exemplo.com
+
+# Integração com bancos (Pluggy). Pegue as credenciais em dashboard.pluggy.ai → sua aplicação.
+# No site publicado, use `npx wrangler secret put ...` em vez deste arquivo.
+# PLUGGY_CLIENT_ID=
+# PLUGGY_CLIENT_SECRET=
+# Chave que vai na URL do webhook (invente um texto longo e aleatório).
+# PLUGGY_WEBHOOK_TOKEN=

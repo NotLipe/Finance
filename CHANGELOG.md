@@ -3,6 +3,30 @@
 Todas as mudanças relevantes do projeto ficam registradas aqui.
 Cada versão tem sua própria pasta no repositório (ex.: `alpha_0.2/`).
 
+## [beta 0.9.0] — 2026-12-18
+
+**Integração com bancos** (Open Finance via Pluggy), a função principal do projeto daqui para frente.
+
+### Adicionado
+- Tela **Bancos** no menu:
+  - **Conectar banco** abre o widget oficial da Pluggy (banco direto ou Meu Pluggy), com a data a partir da qual importar.
+  - Lista **A revisar**: cada transação que chegou mostra a categoria sugerida; você troca se quiser e dá OK, ou usa "Confirmar todas".
+  - **Possível repetida**: quando uma transação do banco bate com uma lançada à mão (mesmo valor, até 2 dias de diferença), o app pergunta qual fica.
+  - Conexões com logo do banco, contas e cartões, situação (Atualizado, Atualizando, Precisa reconectar), resultado da última busca e os botões Atualizar, Reconectar e Desconectar.
+- **Categoria automática** no servidor: o que você já confirmou para a mesma descrição, assinaturas conhecidas, as regras da importação CSV, compras parceladas no cartão (Parcelas) e a categoria da Pluggy.
+- **Sem contar duas vezes**: pagamento de fatura (com o cartão também conectado) e transferências entre contas suas são ignorados; transações pendentes esperam até serem lançadas.
+- Transações chegam por **webhook** da Pluggy (quase na hora), por uma **rotina a cada 4 horas** e pelo botão **Atualizar**. Se o banco remover uma transação que você ainda não revisou, ela some do app.
+- Aviso na **Visão geral** e número no menu quando há transações para revisar; etiquetas "banco" e "revisar" na lista de transações; o formulário mostra a conta e o texto original do extrato.
+
+### Alterado
+- As regras de categoria por palavra-chave saíram do importador CSV para um módulo compartilhado com o servidor.
+- `preview_urls` desligado no Worker: só o endereço principal, protegido pelo Access, fica no ar.
+
+### Segurança
+- Credenciais da Pluggy só como segredos do Worker. O navegador recebe apenas um token de uso restrito para o widget.
+- O webhook é o único caminho sem login e exige a chave secreta na URL ou a assinatura da Pluggy; mesmo assim, o servidor sempre busca os dados de novo na Pluggy em vez de confiar no aviso.
+- Uma conexão criada por outro e-mail não pode ser ligada à sua conta.
+
 ## [beta 0.8.1] — 2026-12-17
 
 Primeira versão **beta**: o Finance sai do `localhost` e vai para a nuvem (Cloudflare).

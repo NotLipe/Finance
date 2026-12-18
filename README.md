@@ -11,7 +11,8 @@ Ferramenta de controle de gastos — inicialmente para uso pessoal, com planos d
 - [`alpha_0.6/`](alpha_0.6/) — tudo da 0.5 + **Assinaturas** (mini dashboard com logos dos serviços, peso na renda e status de cobrança).
 - [`alpha_0.7/`](alpha_0.7/) — tudo da 0.6 + **Contas** (compras parceladas, recomendação de quanto ainda cabe no mês e card "A pagar" no dashboard).
 
-- [`beta_0.8.1/`](beta_0.8.1/) — versão atual: tudo da 0.7 rodando na **Cloudflare** (Workers + banco D1), com login via Cloudflare Access e sincronização entre computador e celular. Veja o README da pasta para publicar.
+- [`beta_0.8.1/`](beta_0.8.1/) — tudo da 0.7 rodando na **Cloudflare** (Workers + banco D1), com login via Cloudflare Access e sincronização entre computador e celular. Veja o README da pasta para publicar.
+- [`beta_0.9.0/`](beta_0.9.0/) — versão atual: tudo da 0.8.1 + **integração com bancos** (Open Finance via Pluggy): transações chegam sozinhas, com categoria automática e uma lista "A revisar".
 
 O histórico de mudanças está no [CHANGELOG](CHANGELOG.md).
 
@@ -25,6 +26,6 @@ O histórico de mudanças está no [CHANGELOG](CHANGELOG.md).
 - [x] Contas (compras parceladas)
 - [ ] Saldos por banco
 - [x] Login e sincronização na nuvem (Cloudflare Access por enquanto)
-- [ ] **Integração com bancos** (transações automáticas) — próxima prioridade
+- [x] **Integração com bancos** (Pluggy / Open Finance)
 - [ ] Login próprio (Google) para abrir para outras pessoas
 - [ ] Versões desktop e mobile
